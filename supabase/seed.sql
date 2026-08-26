@@ -1,0 +1,22 @@
+-- ============================================================
+-- Ajaia Docs — Seed Script
+-- Creates demo accounts for testing sharing and collaboration
+-- ============================================================
+
+-- Note: In Supabase, users are normally created via Supabase Auth API
+-- or the Supabase Dashboard > Authentication > Users > Add User.
+--
+-- Recommended Demo Accounts to create in Supabase Auth Dashboard:
+--
+-- Account 1:
+-- Email: dilip@ajaiadocs.com
+-- Password: DemoPassword123!
+-- Full Name (user metadata): Dilip
+--
+-- Account 2:
+-- Email: alex@ajaiadocs.com
+-- Password: DemoPassword123!
+-- Full Name (user metadata): Alex
+--
+-- When these users sign up or are created in Auth, the trigger
+-- on_auth_user_created automatically populates the `public.profiles` table.
